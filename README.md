@@ -49,7 +49,7 @@ python xml2test.py misol.xml
 ### 3. Test sarlavhasini o‘zgartirib yaratish (`-t` / `--title`)
 HTML sahifa ichida ko‘rinadigan test nomini qo‘lda belgilash:
 ```bash
-python xml2test.py misol.xml -t "Boʻlinmalar kundalik faoliyatini boshqarish"
+python xml2test.py misol.xml -t "Bu xml faylining mavzusi sifatida saqlanadi"
 ```
 
 ### 4. Bir nechta faylni birdaniga o‘girish va variantlarni saqlab qolish (`--keep-all`)
