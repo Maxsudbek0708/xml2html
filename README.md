@@ -1,6 +1,6 @@
-# 📝 xml2test — MyTestX (.xml) → Interaktiv Oflayn Test (.html)
+# 📝 xml2test — MyTest (.xml) → Interaktiv Oflayn Test (.html)
 
-**`xml2test.py`** — bu **MyTestX** dasturida yaratilgan `.xml` formatidagi test fayllarini hech qanday internet ulanishisiz ishlaydigan, zamonaviy va interaktiv bitta `.html` faylga aylantiruvchi Python skripti.
+**`xml2test.py`** — bu **MyTest** dasturida yaratilgan `.xml` formatidagi test fayllarini hech qanday internet ulanishisiz ishlaydigan, zamonaviy va interaktiv bitta `.html` faylga aylantiruvchi Python skripti.
 
 ---
 
