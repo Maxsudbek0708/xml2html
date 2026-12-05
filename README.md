@@ -43,13 +43,13 @@ python xml2test.py
 ### 2. Buyruqlar satri (CLI) orqali bevosita
 Aniq bir faylni HTML formatiga o‘girish:
 ```bash
-python xml2test.py BKFB.xml
+python xml2test.py misol.xml
 ```
 
 ### 3. Test sarlavhasini o‘zgartirib yaratish (`-t` / `--title`)
 HTML sahifa ichida ko‘rinadigan test nomini qo‘lda belgilash:
 ```bash
-python xml2test.py BKFB.xml -t "Boʻlinmalar kundalik faoliyatini boshqarish"
+python xml2test.py misol.xml -t "Boʻlinmalar kundalik faoliyatini boshqarish"
 ```
 
 ### 4. Bir nechta faylni birdaniga o‘girish va variantlarni saqlab qolish (`--keep-all`)
@@ -73,7 +73,7 @@ python xml2test.py *.xml --keep-all
 ## 📂 Natija
 
 Dastur ishga tushirilgandan so‘ng, tanlangan `.xml` fayl yonida xuddi shu nomda `.html` fayl yaratiladi:
-* `BKFB.xml` ➔ `BKFB.html`
+* `misol.xml` ➔ `misol.html`
 
 Hosil bo‘lgan `.html` faylni Telegram orqali yuborish, telefon xotirasiga tashlash yoki istalgan brauzerda (Chrome, Edge, Safari, Firefox) ochib foydalanish mumkin.
 
